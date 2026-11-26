@@ -1,0 +1,4 @@
+telegram-bot/
+prompts/
+*.bat
+.git/
